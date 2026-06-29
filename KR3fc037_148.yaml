@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/148
+seq: 148
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二九六分多十一率六五六一五三六分少十三率五九六三七七六分多十五率三三五五四四三二分為三率率數次以二率率數與三率率數相乘一率除之得一四率少六率四九五分多八率四一六七九分少十率一九七二二七八分多十二率五八七四一三三九八分少十四率一一七三三二二二二二八分多十六率一六三三七一一四四九四三二分為四率率數以十倍二率為一二率故求得百倍三率為一三率千倍四率為一四率餘仿此次依前各率原分母數列之四
+  hash: sha256:6b889e85a4d91f8a36a9c91c2b6c4bd2ef3eaed022b7c7c448fe2807f2d2c294
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:e2ac2928bd86663a24832aeba531a8650687a2011311acd57c4a40ba587e6a33

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/45
+seq: 45
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:abf27ecd94b2ba662d4474125cfad8939850a2d7c0840916a02d95eb25a35a56

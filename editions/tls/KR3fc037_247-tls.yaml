@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/247
+seq: 247
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 設圜半徑爲連比例第一率一分弧正矢爲連比例第三率二分之一十分全弧正矢率數如前題所得求百分全弧正矢率數幾何如圖甲爲圜心甲乙類爲半徑乙丙丁爲百分全弧乙丙爲一分弧乙丙戊爲十分弧爲全弧十分之一乙丙弧之正矢爲一分弧正矢戊已爲十分弧正矢丁庚爲百分全弧正矢法
+  hash: sha256:d06e114872e5600ee81ef0f3f631a07cab8834312f2bee69b141b289442473c2
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:7890656f2df5f3e74993fbba4c02a43b489770399f68650a6551134474c42839

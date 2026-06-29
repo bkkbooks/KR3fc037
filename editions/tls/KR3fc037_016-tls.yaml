@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷二用法角度求八線二題直線三角形邊角相求二題弧線三角形邊角相求三題卷三法解上分弧通弦率數求全弧通弦率數法解共八題弧背求通弦法解通弦求弧背法解弧背正弦相求法解卷四法解下分弧正矢率數求全弧正矢率數法解共八題弧背求正矢法解正矢求弧背法解
+  hash: sha256:555ade96d67d70d56b37d0d79d5ee000ef00ea9e6f638e940aba2318e5eaeb4f
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:5c17aa5fa60e0f3463c009feb2b9c0fc8231f2dd49d3e481a168bd55a4995e18

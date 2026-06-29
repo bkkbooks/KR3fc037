@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/286
+seq: 286
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右以三率率數求五七九等率率數俱與通弦求弧背同建功案三率自乘一率除之得五率法與前二率自乘得三率同惟分母與前不同其本法亦甚煩改用捷法如第二行自乘用五乘二
+  hash: sha256:12a1df912e9e1c0b5f45096e7462b57f5d551e3f31a19af531caca10a49e70e4
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:9062d2ec5354b3b12ead2343b96f9555a759e892b5afc84fbe27cbcb002165b5

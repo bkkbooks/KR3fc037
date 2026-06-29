@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/258
+seq: 258
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右第八條所得即百分全弧正矢之率數也
+  hash: sha256:036bd2f9414110b55efcd16da5480882113eb4b7c669f09a6437858492ae67bb
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:eae4b42686302ae92cc504747bc0f81828a9736154ac3041041d8f37d1fe68f2

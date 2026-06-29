@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/169
+seq: 169
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右第八條所得即千分全弧通弦之率數也
+  hash: sha256:5dfd24ec85eb626fdabf9023e181a50c9685859701ec00c25ad24cd0593976a8
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:be473e47a4938ac830cb99bf2b58d76170c23a6c362f9f483d1d2d4576762701

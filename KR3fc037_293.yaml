@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/293
+seq: 293
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 依次加至第八條右得一整三率為以弧背為二率之三率左得一三率加五率一分七率四分九率三六分十一率五七六分十三率一四四分十五率五一八四分十七率二五四一六分即倍正矢為三率求以弧背為二率之三
+  hash: sha256:4964e98ab7a9675be739933ee8a22f1c876d5ba88a5779117e879bd76ce7c703
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:3c206f993dd63d8545edbbbfe442db2c691e3fed64ad8dc8e7583037a9832543

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/288
+seq: 288
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 除以二行乘三行用十四乘三除以二行乘四行用十五乘二除以二行乘五行用十一乘以二行乘六行用九十一乘六除如第三行自乘用十四乘以三行乘四行用三十三乘以三行乘五行用一千一乘五除如第四行自乘用四百二十九乘四除餘悉與前通弦求弧背遞求各率法同
+  hash: sha256:2603f5d95b2953d1f78c7c2e11c9f4c8cffa2613733b9d164293864cd3bdc029
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:86d5c61ae570c0d80f8b68b048f63041dc887b7490d2a7cd9e4bf0aed3a7f477

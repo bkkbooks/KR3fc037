@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/72
+seq: 72
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 弧餘弦卯辰爲三率求得四率六四一五七三九爲辰未線次以辰未爲勾辛辰爲股求得辛未弦九一三六一五四爲星距赤極正弦以正弦與半徑相減餘八六三八四六爲星距赤極餘矢按正矢求弧背法求得弧背四一八七七以一秒之弧背除之得八六三六四五爲秒數遞以六十進之得二十三度五十九分二十四秒半爲星距赤極餘度卽星距赤道北緯度辛癸與象限九十度相減得六十六度零三十五秒半爲星距赤極甲辛次以星距赤極正弦辛未爲一率垂弧正弦辛辰爲二率半徑癸卯爲三率求得四率七一一九四四爲星距夏至赤道正弦癸申隨求得餘弦卯申七
+  hash: sha256:e0ec1a54b31f22c4dd1efd2c5e75fbfc5b0e0cb0ad745cc5efe685a04b71ed36
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:fe4411f817a3c18c8b3867b1c2a314399fad139a05b9ef50906428e72c25867c

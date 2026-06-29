@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/112
+seq: 112
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 又六次十六分十六率之四與四分又三次十六分十率之一等次另書十率相等數于上四率相等數于下乘除得十二律一分分母如前少十四率五分多十六率十分與十二率一分等次另書十二律相等數于上四率相等數于下乘除得十四率一分少十六率六分與十四率一分等次另書十四率相等數于上四率相等數于下乘除得十六率一分與十六率一分等既得各率相等數乃置四率相等數于上依右所少數取左右相等數纍加之俱如前法得右四率一分與左四率一分多六率一分八率二分十率五分十二率十四分十四率四十二分十六率一百三十二分等左
+  hash: sha256:c177bb4ddb62ad21296c32b1bcd9c4f84f74cfcbe313b16f56826df819e9908a
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:838d4ce384ecfd1599ef2f67f507da693b728378159e9e056b4b81dccc9bafc9

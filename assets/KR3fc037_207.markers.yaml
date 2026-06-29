@@ -1,0 +1,10 @@
+canonical_identifier: bkk:krp/KR3fc037/bkk/v1/markers/207
+seq: 207
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fc037_tls_001-p104.s1.1}
+  - {type: line-break, offset: 0, content: '', id: KX_1_dup95, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: line-break, offset: 8, content: '', id: KR3fc037_tls_207-bkklb1}
+  back: []
+hash: sha256:04850528bad25ddc56cc247dd0160d7cc0dddbabd7c4ecca77cb5675293da645

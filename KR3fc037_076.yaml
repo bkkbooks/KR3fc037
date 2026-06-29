@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/76
+seq: 76
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 八一九六三為總弧餘弦比例得乙丑甲丑之餘弧背五二七三八三二求得正弦丑卯五三二七一三為較弧餘弦以兩餘弦相加得七九一四六七六子辰折半得三九五七三三八辰巳與午未等為中數為一率比例得辛癸甲辛之餘弧背四一八七六九一求得正弦辛申四六五七九四為星距赤極餘弦與較弧餘弦丑卯相減餘九六六九一九為矢較丑酉與戌辛等為二率半徑戊庚為三率求得四率二四四三三五七一二為星距夏至黃道正矢戊壬求得弧背七一四一二八五五以一秒之弧背除之得一四七三為秒數收作一宮十度五十五分為星距夏至黃道度加六宮得七宮為午宮
+  hash: sha256:dd4e9297f74a43a4c021062eb0ad6d011bfa1870fbb46eeb046df30aa9a73786
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:4ee8a2c91ef5d72f34639ed4918c538d3abfa2cdfa6722f7ea75684bf55e7812

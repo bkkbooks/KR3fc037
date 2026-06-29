@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/225
+seq: 225
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 必爲二歸之數再以一率與三率爲比必爲兩次二歸之數是逐次比例之中已默寓一四歸矣故弧背通弦相求之法省一四歸卽爲弧背正弦相求之法也割圜密率捷法卷三終
+  hash: sha256:4a70876a97b7bdc801743fd0c937ea8eb79f21b3958320aefc0894e9897da7d3
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:072b75635bf823640b5f55a7ebe8b9deb6a066f70739d13b603179cc5a6bb423

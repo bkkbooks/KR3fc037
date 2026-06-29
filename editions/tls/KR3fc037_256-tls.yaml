@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/256
+seq: 256
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右三率率數自乘一率除之得五率率數三率率數五率率數相乘一率除之得七率率數逐次求至第十七率率數之式也其以十分弧正矢各率共數徧乘所得各率諸數得應加應減之數與求通弦率數法無異茲不復詳惟列逐條加減之式
+  hash: sha256:a45f462fcf01e95ac3f385206402ee6b2bbc94019747d62931edcb08bcddc440
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:15d5f240e83a9762fd173601f10fc49795c81697b3b8bb0f3f703e1f736e37c1

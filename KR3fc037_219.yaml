@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/219
+seq: 219
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二五分十六率一八二六一四六八二一五分即通弦求弧背之率數也又各率分數漸增與弧背求通弦皆為一分者不同至六率須用乘法九乘至八率須兼用乘除二二五乘九除向後分數愈多布算較繁今逐次以前率分數除後率分數建功案此除法也以二率一分加四率一分六率九分八率二二五分十率一一二五分十二率八九三二五分十四率一八五六二五分遞降二位使二率為四率四率為六率橫列于上為前率分數副以四率一分六率九分八率二二五分十率一一二五分
+  hash: sha256:d5253174ebf8e295f9ea230d4fc509f4dcad9e393d240d8d2df264476cfb35ad
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:e9c6e7686690c13829976602535f49244b8e674dd3b61a0fa7013deeb56af29a

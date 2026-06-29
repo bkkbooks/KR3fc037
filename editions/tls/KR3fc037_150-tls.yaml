@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/150
+seq: 150
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 率子數書原數餘率子數以四因之四率加分母四餘率加分母十六十六爲四之四倍故子數以四因之餘仿此得四率一分少六率一九八分多八率一六六七一六分少十率七八八九一一二分多十二率二三四九六五三五九二分少十四率四六九三二八八八九一二分多十六率六五三四八四五七九七七二八分爲四分四率之一之率數以備後四分四率之共率數相乘之用六八等率同此又以三率率數與四率率數相乘一率除之得一六率少八率八二五分多十率一
+  hash: sha256:ed2427a8cffc33b9d1c5e80bfc4cf07f054a88d44a55fc7f7a795319153374e2
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:4b6e541d453d751fc3273e51807dd261587117dc28d31588329654fdf4f1eb61

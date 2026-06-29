@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/158
+seq: 158
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二率率數卽十分弧通弦率數得一二率少四率一六五分多六率三三分少八率二一四五分多十率六七七五分少十二率四一九九分少十四率二二六一分少十六率二九七一六分爲共二率率數爲第一條又以十分弧通弦率數應減之四率共分數徧乘四率一分率數得四率一六五分少六率三二六七分多八率二七五八一四分少十率一三一七三四八分多十二率三八七六九二八四二六八分少十四
+  hash: sha256:1fbef74c6f130b1c832d56986e319e72a75b6b78bc618ee3087c60a6e05ebc6c
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:aec0d607db9d3bb2d01d021045e4fb3456f9afab545162c0c53971a2984cd561

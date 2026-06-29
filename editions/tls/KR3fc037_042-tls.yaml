@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/42
+seq: 42
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 象限弧相減卽得本弧割圜密率捷法卷一終
+  hash: sha256:a5c371340086fd97ee0b45081cc5dcc145a8473fffb100df641bb3ccc7e839b8
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:6764cdd62be1456c59250f678c80e5936b35d6aaf8352851f9df50235aa9fa43

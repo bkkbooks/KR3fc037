@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/68
+seq: 68
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 子二正弧三角形算之先用丁辛子形如第二圖比例得丁辛星距黃極之餘弧背卽辛壬星距黃道北緯度之弧背一一七五一八八三三求得正矢六八九七四與半徑相減得九九三一二六爲丁辛星距黃極之正弦辛丑又比例得丁角星距夏至黃道弧背七一四一三五五求得正弦壬寅六五四九六五次以半徑壬卯爲一率丁角正弦壬寅爲二率丁辛正弦辛丑爲三率求得四率六五四四三爲垂弧正弦辛辰次用辛丑辰勾股形有辛丑弦辛辰股求得丑辰勾七五四五一次以垂弧餘弦卯辰爲一率丑辰爲二率半徑子卯爲三率求得四率九八八一三九爲垂弧距黃極丁子之正
+  hash: sha256:0aded838a35d51a0be035cd377db4982fe05753e5e509535c312ac3a7cfba545
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:a958d1fa2e6b93937f99f2c73cccc2543bd4fd5b7271b7c0d2f5f99c4ed1da86

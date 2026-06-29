@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/264
+seq: 264
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右第八條所得卽千分全弧正矢之率數也設圜半徑爲連比例第一率一分弧正矢爲連比例第三率一分之一有十分全弧正矢率數千分全弧正矢率數皆見前題所得求萬分十分千分相乘之數全弧正矢率數幾何
+  hash: sha256:83912341a6fbf1ee5c0e1a2d734470e9b43116d601eef2ea5513f3a7306abf29
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:426c1efb7619b4bc9bf327d51d1f3a453c4d93009b5919a4e413c6957b67c75a

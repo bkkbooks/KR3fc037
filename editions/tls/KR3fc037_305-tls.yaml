@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/305
+seq: 305
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 爲借弧餘弦以正弦丁巳與借弧正弦丙辛相減餘丙癸爲正弦較以餘弦丁庚與借弧餘弦丙壬相減餘丁癸爲餘弦較次以丙癸正弦較爲股丁癸餘弦較爲勾求得丙丁弦爲丙子丁弧之通弦次用丙丁通弦依通弦求弧背法求得丙子丁弧爲較弧與丙戊借弧相減得丁戊弧卽丁巳正弦丁庚餘弦所求之弧背也此係所借之弧大於所求之弧若所借之弧小於所求之弧如第二圖其求較弧之法俱與前同惟求得丙丁較弧則與丙戊借弧相加得丁戊弧卽丁巳正弦丁庚餘弦所求之弧背也割圜密率捷法卷四終
+  hash: sha256:06fa24124735f1d30e2407fa22ea49e3f8b092cd515899f4446ba5cc0bf6c27d
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:2d2bc9b1a7efe3769f674321c8912255f6d6c76c117beffcd7e282d08d0dda07

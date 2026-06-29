@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/156
+seq: 156
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 之得四分又四次十六分十二率之一之率數又以三率率數與十二率率數相乘一率除之得一十兆十四率少十六率二一四五兆分爲十四率率數依各率原分母列之得四分又五次十六分十四率之一之率數又以三率率數與十四率率數相乘一率除之得一十兆十六率爲十六率率數依原分母列之得四分又六次十六分十六率之一之率數此以十分弧通弦率數爲二率率數求得各率率數又依各原率原分母數取其一分之率數也乃以十分弧通弦率數之二率共數一徧乘
+  hash: sha256:c1edd943002ab57e909e787b1bf03aa71aa98f9fd98f571757fc7e619771dbd8
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:5680027b8e1a5238a9f69d345199060412028ec6d4bef1e5d9665df94e4daa3b

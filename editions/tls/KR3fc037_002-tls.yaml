@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/2
+seq: 2
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 率捷法道光已亥孟秋石梁岑氏校刊
+  hash: sha256:362bf1091d225c30d54211ab7ca94846f69f9d5dd25895b030995daca31cb2bd
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:c5d9c58839527792bf34bed7ea23fc1482240ba6ee899db8e9e71be80b385d21

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc037/tls/v1/juan/18
+seq: 18
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 弧矢相求法解弧矢弦正餘互用法解借弧背求正弦餘弦法解借正弦餘弦求弧背法解
+  hash: sha256:8d14e39ff67c041c67a9e056adc06d47755d696353087496cc8c8488e12b04a9
+metadata:
+  title: 割圈密率捷法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc037.xml
+hash: sha256:f29a67db2688767ef4ece8f7e20a84d39aa9c69f13bdd335ae2490429c1b0f01
