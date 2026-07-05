@@ -27,7 +27,6 @@ markers:
   - {type: line-break, offset: 88, content: '', id: KX_8_dup99, _xml_error: duplicate-id, _xml_original_id: KX_8}
   - {type: 'tls:seg', offset: 97, content: '', id: KR3fc037_tls_001-p106.s9}
   - {type: line-break, offset: 97, content: '', id: KX_9_dup2, _xml_error: duplicate-id, _xml_original_id: KX_9}
-  - {type: substitution, offset: 103, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   - {type: 'tls:seg', offset: 106, content: '', id: KR3fc037_tls_001-p106.s11}
   - {type: line-break, offset: 106, content: '', id: KX_11_dup98, _xml_error: duplicate-id, _xml_original_id: KX_11}
   - {type: 'tls:seg', offset: 115, content: '', id: KR3fc037_tls_001-p106.s12}
@@ -39,7 +38,6 @@ markers:
   - {type: 'tls:seg-start', offset: 134, content: '', id: KR3fc037_tls_001-p106.s14.2, seg_type: comm, member_ids: [KR3fc037_tls_001-p106.s14.2]}
   - {type: 'tls:seg', offset: 134, content: '', id: KR3fc037_tls_001-p106.s14.2}
   - {type: line-break, offset: 139, content: '', id: KR3fc037_tls_213-bkklb4}
-  - {type: substitution, offset: 139, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
   - {type: 'tls:seg-end', offset: 144, content: '', id: KR3fc037_tls_001-p106.s14.2_end, seg_type: comm}
   - {type: 'tls:seg', offset: 144, content: '', id: KR3fc037_tls_001-p106.s14.3}
   - {type: 'tls:seg', offset: 147, content: '', id: KR3fc037_tls_001-p106.s15}
@@ -55,4 +53,4 @@ markers:
   - {type: line-break, offset: 179, content: '', id: KX_18_dup3, _xml_error: duplicate-id, _xml_original_id: KX_18}
   - {type: line-break, offset: 188, content: '', id: KR3fc037_tls_213-bkklb6}
   back: []
-hash: sha256:1fef943a314be09787cfaf15b4da4b6858df7ba865955b312de8d29742871c6a
+hash: sha256:e5d0e6c47ca530bdb60798f7997ff041bdd5ff83f3db3864fd434b68b0948770

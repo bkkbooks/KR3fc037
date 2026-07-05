@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 右第八條所得即百分全弧正矢之率數也
-  hash: sha256:036bd2f9414110b55efcd16da5480882113eb4b7c669f09a6437858492ae67bb
+  text: 右第八條所得卽百分全弧正矢之率數也
+  hash: sha256:36ade23a46b67f9278bceb068b848247a3842498ff9d098fe0756526d44ffe97
 metadata:
   title: 割圈密率捷法
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc037.xml
-hash: sha256:eae4b42686302ae92cc504747bc0f81828a9736154ac3041041d8f37d1fe68f2
+hash: sha256:4a260527a8f7452567ab526cc18b243fd312944c82319cdb9e414dba9e9dd7b8
