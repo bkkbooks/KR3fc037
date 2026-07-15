@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 法以弧背求通弦其率數卽二率數及又二率數各爲第一條左右置於上次取前所得四率共率數並各率分母數及又四率數另書於下於各率上俱加一二十四分母數卽如二十四除之取四率二十
-  hash: sha256:49d9c7de2b471ca6a752a3ea9532960fc26879cd0dc26c37d938482e8b0299a0
+  text: 法以弧背求通弦其率數即二率數及又二率數各為第一條左右置於上次取前所得四率共率數並各率分母數及又四率數另書於下於各率上俱加一二十四分母數即如二十四除之取四率二十
+  hash: sha256:151e21a0c475580e23581b5771439868171f94cd101424273b9dd208b3e5ad09
 metadata:
   title: 割圈密率捷法
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc037.xml
-hash: sha256:fdafeea9c47bbec44e1a6d7b3e7fa920f8afbf188d337b6a7a64f8ab40922b2d
+hash: sha256:7f43022d38373929f0ccc682e63a36e150f9ab089e8ad02403b5f488d199bac8
